@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stego Hide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Stego Hide — Image Steganography</h1>
+
+    <div class="tabs">
+      <div class="tab active" data-tab="encode">Encode (Hide)</div>
+      <div class="tab" data-tab="decode">Decode (Reveal)</div>
+    </div>
+
+    <!-- ENCODE PANEL -->
+    <div class="panel active" id="encode">
+      <label>1. Choose a cover image (PNG recommended)</label>
+      <input type="file" id="coverImg" accept="image/*" />
+      <img id="coverPreview" class="preview" />
+      <div class="info" id="capacityInfo"></div>
+
+      <label>2. Secret message</label>
+      <textarea id="secretMsg" placeholder="Type your hidden message..."></textarea>
+
+      <button id="encodeBtn" disabled>Encode & Download</button>
+      <div class="status" id="encodeStatus"></div>
+    </div>
+
+    <!-- DECODE PANEL -->
+    <div class="panel" id="decode">
+      <label>Load the stego image</label>
+      <input type="file" id="stegoImg" accept="image/*" />
+      <img id="stegoPreview" class="preview" />
+
+      <button id="decodeBtn" disabled>Decode Message</button>
+      <div class="status" id="decodeStatus"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
